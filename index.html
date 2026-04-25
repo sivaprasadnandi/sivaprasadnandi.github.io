@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siva Prasad Nandi | Technology Leadership</title>
+  <meta
+    name="description"
+    content="Official profile page for Siva Prasad Nandi, Director of Software Development at Oracle, highlighting leadership, awards, keynote speaking, and professional recognition."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f3efe8;
+      --surface: rgba(255, 255, 255, 0.78);
+      --surface-strong: #fffdf9;
+      --surface-dark: #122231;
+      --text: #11202d;
+      --muted: #51606b;
+      --line: rgba(17, 32, 45, 0.12);
+      --accent: #b84d2a;
+      --accent-deep: #863217;
+      --accent-soft: #f1c8b7;
+      --teal: #0f766e;
+      --gold: #d7a93f;
+      --shadow: 0 20px 60px rgba(17, 32, 45, 0.12);
+      --max-width: 1180px;
+      --radius-xl: 32px;
+      --radius-lg: 24px;
+      --radius-md: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      background:
+        radial-gradient(circle at top left, rgba(215, 169, 63, 0.18), transparent 28%),
+        radial-gradient(circle at top right, rgba(15, 118, 110, 0.12), transparent 24%),
+        linear-gradient(180deg, #f8f3ec 0%, #f3efe8 35%, #efe7dd 100%);
+      color: var(--text);
+      font-family: "Manrope", sans-serif;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+    }
+
+    .shell {
+      width: min(var(--max-width), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(18px);
+      background: rgba(243, 239, 232, 0.78);
+      border-bottom: 1px solid rgba(17, 32, 45, 0.08);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 76px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, var(--accent) 0%, #dd815d 100%);
+      color: #fff;
+      box-shadow: 0 14px 24px rgba(184, 77, 42, 0.28);
+    }
+
+    .brand-text {
+      font-size: 0.98rem;
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 18px;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .nav a:hover,
+    .nav a:focus-visible {
+      color: var(--text);
+    }
+
+    .hero {
+      padding: 42px 0 24px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(280px, 430px);
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .hero-copy,
+    .hero-card,
+    .panel,
+    .evidence-card,
+    .timeline-card,
+    .contact-card {
+      border: 1px solid rgba(17, 32, 45, 0.1);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+
+    .hero-copy {
+      border-radius: var(--radius-xl);
+      padding: clamp(28px, 4vw, 48px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-copy::after {
+      content: "";
+      position: absolute;
+      inset: auto -60px -60px auto;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(215, 169, 63, 0.3), transparent 68%);
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(184, 77, 42, 0.08);
+      color: var(--accent-deep);
+      font-size: 0.83rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      margin: 18px 0 18px;
+      max-width: 11ch;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(3rem, 8vw, 5.9rem);
+      line-height: 0.95;
+      letter-spacing: -0.05em;
+    }
+
+    .hero-lead {
+      margin: 0;
+      max-width: 62ch;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .hero-highlights {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 28px 0 0;
+    }
+
+    .hero-stat {
+      padding: 16px 16px 18px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(17, 32, 45, 0.08);
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.65rem;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .hero-stat span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      text-decoration: none;
+      font-weight: 700;
+      transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease;
+    }
+
+    .button:hover,
+    .button:focus-visible {
+      transform: translateY(-1px);
+    }
+
+    .button-primary {
+      background: linear-gradient(135deg, var(--accent) 0%, #dd815d 100%);
+      color: #fff;
+      box-shadow: 0 14px 24px rgba(184, 77, 42, 0.2);
+    }
+
+    .button-secondary {
+      border-color: rgba(17, 32, 45, 0.16);
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.7);
+    }
+
+    .hero-card {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(180deg, rgba(18, 34, 49, 0.98), rgba(18, 34, 49, 0.92));
+      color: #fff;
+    }
+
+    .hero-photo {
+      position: relative;
+      min-height: 420px;
+      background:
+        linear-gradient(180deg, rgba(18, 34, 49, 0.08), rgba(18, 34, 49, 0.44)),
+        url("assets/home-profile.jpg") center top / cover no-repeat;
+    }
+
+    .hero-photo::after {
+      content: "";
+      position: absolute;
+      inset: auto 20px 20px auto;
+      width: 116px;
+      height: 116px;
+      border-radius: 28px;
+      background: linear-gradient(135deg, rgba(215, 169, 63, 0.9), rgba(184, 77, 42, 0.92));
+      filter: blur(1px);
+      opacity: 0.9;
+    }
+
+    .hero-card-copy {
+      padding: 24px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .hero-card-copy p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .hero-card-title {
+      margin: 0;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.6rem;
+      line-height: 1.05;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #f9efe5;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    main {
+      padding-bottom: 52px;
+    }
+
+    .section {
+      padding: 18px 0;
+    }
+
+    .section-heading {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      letter-spacing: -0.04em;
+    }
+
+    .section-heading p {
+      margin: 0;
+      max-width: 56ch;
+      color: var(--muted);
+    }
+
+    .grid-two {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .grid-three {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .panel {
+      border-radius: var(--radius-lg);
+      padding: 24px;
+    }
+
+    .panel h3 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      font-family: "Space Grotesk", sans-serif;
+    }
+
+    .panel p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .accent-panel {
+      background: linear-gradient(180deg, rgba(184, 77, 42, 0.98), rgba(134, 50, 23, 0.96));
+      color: #fff;
+    }
+
+    .accent-panel p {
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    .list {
+      margin: 16px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .list li {
+      padding-left: 18px;
+      position: relative;
+      color: inherit;
+    }
+
+    .list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.8em;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+      opacity: 0.7;
+    }
+
+    .timeline-card {
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: grid;
+      gap: 18px;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 96px minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+
+    .timeline-item:first-child {
+      border-top: 0;
+      padding-top: 0;
+    }
+
+    .timeline-year {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--accent-deep);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .timeline-item h3 {
+      margin: 0 0 6px;
+      font-size: 1.08rem;
+    }
+
+    .timeline-item p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .evidence-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .evidence-card {
+      border-radius: 22px;
+      overflow: hidden;
+      text-decoration: none;
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .evidence-card:hover,
+    .evidence-card:focus-visible {
+      transform: translateY(-3px);
+      box-shadow: 0 24px 54px rgba(17, 32, 45, 0.16);
+    }
+
+    .evidence-card img {
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: #efe9e2;
+    }
+
+    .evidence-copy {
+      padding: 18px;
+      background: var(--surface-strong);
+    }
+
+    .evidence-copy h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+      font-family: "Space Grotesk", sans-serif;
+    }
+
+    .evidence-copy p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .contact-card {
+      border-radius: var(--radius-xl);
+      padding: clamp(24px, 4vw, 40px);
+      background:
+        radial-gradient(circle at top right, rgba(215, 169, 63, 0.2), transparent 34%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.86), rgba(255, 253, 249, 0.94));
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+      gap: 22px;
+      align-items: center;
+    }
+
+    .contact-card h2 {
+      margin: 0 0 14px;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(1.9rem, 4vw, 3rem);
+      letter-spacing: -0.04em;
+    }
+
+    .contact-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .contact-links {
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-links a {
+      display: block;
+      text-decoration: none;
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid rgba(17, 32, 45, 0.08);
+      font-weight: 700;
+    }
+
+    .footer {
+      padding: 8px 0 36px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .footer-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 500ms ease, transform 500ms ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1040px) {
+      .hero-grid,
+      .contact-grid,
+      .grid-two,
+      .grid-three,
+      .evidence-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-highlights {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav-wrap {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 14px 0;
+      }
+
+      .nav {
+        gap: 14px;
+        justify-content: flex-start;
+      }
+
+      .hero {
+        padding-top: 22px;
+      }
+
+      .hero h1 {
+        max-width: none;
+      }
+
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="#top" aria-label="Go to top">
+        <span class="brand-mark">SN</span>
+        <span class="brand-text">Siva Prasad Nandi</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#recognition">Recognition</a>
+        <a href="#evidence">Evidence</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="shell hero-grid">
+        <article class="hero-copy reveal">
+          <span class="eyebrow">Director of Software Development</span>
+          <h1>Building resilient cloud systems at scale.</h1>
+          <p class="hero-lead">
+            Siva Prasad Nandi is a technology leader at Oracle focused on cloud architecture,
+            database systems, resilience engineering, and enterprise-scale automation. His work spans
+            high-impact platforms, professional mentorship, peer review, keynote speaking, and globally
+            recognized technology leadership.
+          </p>
+
+          <div class="hero-highlights">
+            <div class="hero-stat">
+              <strong>6,500+</strong>
+              <span>cloud customers supported through large-scale platform initiatives</span>
+            </div>
+            <div class="hero-stat">
+              <strong>7,000+</strong>
+              <span>databases protected and strengthened through resilience-first strategies</span>
+            </div>
+            <div class="hero-stat">
+              <strong>60</strong>
+              <span>countries reached through globally deployed infrastructure and services</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#evidence">Explore Credentials</a>
+            <a class="button button-secondary" href="#contact">Get In Touch</a>
+          </div>
+        </article>
+
+        <aside class="hero-card reveal">
+          <div class="hero-photo" role="img" aria-label="Portrait of Siva Prasad Nandi"></div>
+          <div class="hero-card-copy">
+            <h2 class="hero-card-title">Leadership grounded in delivery, recognition, and community contribution.</h2>
+            <p>
+              Reviewer at IEEE, mentor, judge, keynote speaker, and professional fellow with a track
+              record in enterprise cloud reliability and modern data protection strategy.
+            </p>
+            <div class="tags" aria-label="Professional tags">
+              <span class="tag">Oracle</span>
+              <span class="tag">IEEE Senior Member</span>
+              <span class="tag">IETE Fellow</span>
+              <span class="tag">Keynote Speaker</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <h2>About</h2>
+          <p>
+            A concise profile page designed for GitHub Pages, bringing together executive leadership,
+            technical depth, and verifiable professional recognition in one place.
+          </p>
+        </div>
+
+        <div class="grid-two">
+          <article class="panel reveal">
+            <h3>Professional Profile</h3>
+            <p>
+              Siva Prasad Nandi serves as Director of Software Development at Oracle, where he leads
+              initiatives across enterprise cloud architecture, immutable backup strategy, database
+              services, automation, and reliability engineering. His work connects platform delivery
+              with customer impact, helping large-scale systems become more resilient, secure, and
+              operationally efficient.
+            </p>
+          </article>
+
+          <article class="panel accent-panel reveal">
+            <h3>What This Page Highlights</h3>
+            <p>
+              This site presents a clear public-facing summary of leadership roles, technology focus
+              areas, awards, keynote activity, and certificate-backed evidence that can be shared
+              through a personal GitHub Pages domain.
+            </p>
+            <ul class="list">
+              <li>Enterprise cloud and database leadership</li>
+              <li>External awards and speaking recognition</li>
+              <li>Professional memberships and fellowships</li>
+              <li>Direct access to evidence assets and certificates</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="leadership">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <h2>Leadership Focus</h2>
+          <p>
+            A balanced profile of technical execution, organizational influence, and sustained
+            contribution to the wider computing profession.
+          </p>
+        </div>
+
+        <div class="grid-three">
+          <article class="panel reveal">
+            <h3>Cloud Platform Delivery</h3>
+            <p>
+              Leading mission-critical initiatives around Oracle Fusion Applications, Exadata services,
+              cloud operations, and automation that improve reliability, efficiency, and customer
+              outcomes across large environments.
+            </p>
+          </article>
+
+          <article class="panel reveal">
+            <h3>Resilience Engineering</h3>
+            <p>
+              Advancing strategies such as immutable backups, secure recovery workflows, and scalable
+              data protection models that reduce operational risk and strengthen continuity.
+            </p>
+          </article>
+
+          <article class="panel reveal">
+            <h3>Community Contribution</h3>
+            <p>
+              Supporting the profession through IEEE reviewing, judging, mentoring, scholarly authorship,
+              keynote speaking, and active engagement with technical communities.
+            </p>
+          </article>
+        </div>
+
+        <div class="timeline-card reveal" style="margin-top: 22px;">
+          <div class="timeline-item">
+            <div class="timeline-year">Current</div>
+            <div>
+              <h3>Director of Software Development, Oracle</h3>
+              <p>
+                Driving enterprise cloud and database initiatives with emphasis on reliability,
+                scalable automation, platform modernization, and customer-facing operational impact.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <div>
+              <h3>Invited Keynote Speaker, ICIVC 2025</h3>
+              <p>
+                Delivered a keynote on immutable backups and resilient data protection strategy,
+                reflecting recognized thought leadership in cloud and database resilience.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-year">2025</div>
+            <div>
+              <h3>Times Leadership Award</h3>
+              <p>
+                Honored for Excellence in Information Technology Services, reinforcing impact beyond
+                internal delivery through external recognition.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="recognition">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <h2>Recognition</h2>
+          <p>
+            Professional standing built through recognized memberships, fellowships, speaking
+            invitations, and award-backed evidence.
+          </p>
+        </div>
+
+        <div class="grid-two">
+          <article class="panel reveal">
+            <h3>Professional Distinction</h3>
+            <ul class="list">
+              <li>Senior Member, IEEE</li>
+              <li>Reviewer at IEEE-affiliated venues</li>
+              <li>Fellow, IETE</li>
+              <li>Distinguished Fellow, SCRS</li>
+              <li>Mentor, judge, and conference contributor</li>
+            </ul>
+          </article>
+
+          <article class="panel reveal">
+            <h3>Selected Highlights</h3>
+            <ul class="list">
+              <li>Times Leadership Award 2025 for Excellence in Information Technology Services</li>
+              <li>Keynote Speaker at the 5th International Conference on Intelligent Vision and Computing</li>
+              <li>Peer-reviewed scholarly authorship in enterprise cloud and data protection topics</li>
+              <li>Leadership across secure, scalable, globally distributed cloud systems</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="evidence">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <h2>Evidence & Credentials</h2>
+          <p>
+            These cards link directly to the supporting documents and visual evidence already included
+            in the repository, which makes the page easy to publish and easy to verify.
+          </p>
+        </div>
+
+        <div class="evidence-grid">
+          <a class="evidence-card reveal" href="assets/times-leadership-award.pdf" target="_blank" rel="noreferrer">
+            <img src="assets/times-leadership-award-preview.png" alt="Times Leadership Award certificate preview">
+            <div class="evidence-copy">
+              <h3>Times Leadership Award 2025</h3>
+              <p>Certificate and event evidence for excellence in information technology services.</p>
+            </div>
+          </a>
+
+          <a class="evidence-card reveal" href="assets/icivc-2025-keynote-speaker-certificate.pdf" target="_blank" rel="noreferrer">
+            <img src="assets/icivc-2025-keynote-speaker-certificate-preview.png" alt="ICIVC keynote speaker certificate preview">
+            <div class="evidence-copy">
+              <h3>ICIVC 2025 Keynote</h3>
+              <p>Keynote speaker certificate covering resilient data protection and immutable backups.</p>
+            </div>
+          </a>
+
+          <a class="evidence-card reveal" href="assets/ieee-computer-society-membership.pdf" target="_blank" rel="noreferrer">
+            <img src="assets/ieee-computer-society-membership-preview.png" alt="IEEE Computer Society membership certificate preview">
+            <div class="evidence-copy">
+              <h3>IEEE Computer Society</h3>
+              <p>Membership evidence aligned with continued contribution to the computing profession.</p>
+            </div>
+          </a>
+
+          <a class="evidence-card reveal" href="assets/iete-membership.pdf" target="_blank" rel="noreferrer">
+            <img src="assets/506279-preview-horizontal-padded.png" alt="IETE fellowship certificate preview">
+            <div class="evidence-copy">
+              <h3>IETE Fellowship</h3>
+              <p>Formal fellowship recognition with direct access to the supporting certificate.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="shell">
+        <div class="contact-card reveal">
+          <div class="contact-grid">
+            <div>
+              <h2>Open to thoughtful technical and professional conversations.</h2>
+              <p>
+                For speaking opportunities, leadership networking, professional collaboration, or
+                verification of credentials, this page can act as a lightweight public profile anchored
+                in evidence already hosted with the site.
+              </p>
+            </div>
+            <div class="contact-links">
+              <a href="mailto:sivaprasad.nandi@ieee.org">sivaprasad.nandi@ieee.org</a>
+              <a href="https://www.linkedin.com/in/sivaprasadnandi/" target="_blank" rel="noreferrer">LinkedIn Profile</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-wrap">
+      <span>&copy; <span id="year"></span> Siva Prasad Nandi</span>
+      <span>Designed for GitHub Pages deployment</span>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    document.querySelectorAll(".reveal").forEach((element) => {
+      observer.observe(element);
+    });
+
+    const yearEl = document.getElementById("year");
+    if (yearEl) {
+      yearEl.textContent = new Date().getFullYear();
+    }
+  </script>
+</body>
+</html>
